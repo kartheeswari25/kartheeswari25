@@ -61,7 +61,7 @@
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https:https://www.linkedin.com/in/kartheeswari-n-0a2b48349?utm_source=share_via&utm_content=profile&utm_medium=member_ios">
+  <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
