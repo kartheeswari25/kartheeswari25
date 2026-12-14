@@ -11,11 +11,11 @@
 ### 👩‍💻 About Me
 
 - 🎓 I'm an Artificial Intelligence & Data Science student.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 📊 Exploring Data Science and Data Analytics.
-- 🐍 Currently learning Python and programming.
-- 🌱 Improving my problem-solving skills every day.
-- 🚀 My goal is to become an AI Engineer.
+- Interested in Artificial Intelligence and Machine Learning.
+- Exploring Data Science and Data Analytics.
+- Currently learning Python and programming.
+- Improving my problem-solving skills every day.
+- My goal is to become an AI Engineer.
 
 ---
 
