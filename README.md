@@ -40,9 +40,9 @@
 
 ### 🚀 My Projects
 
-- 🔹 Python Projects – Coming Soon
-- 🔹 Machine Learning Projects – Coming Soon
-- 🔹 Data Science Projects – Coming Soon
+-  Python Projects – Coming Soon
+-  Machine Learning Projects – Coming Soon
+-  Data Science Projects – Coming Soon
 
 ---
 
