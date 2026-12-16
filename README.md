@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ═══════════════════ 01. GALAXY HERO ═══════════════════ -->
@@ -250,7 +249,9 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### ✧ MY CODING ACTIVITY ✧
 
-<img width="100%" src="https://ghchart.rshah.org/9D4EDD/kartheeswari25" alt="GitHub contribution graph" />
+<!-- ANIMATED GITHUB CONTRIBUTION SNAKE -->
+
+<img width="100%" src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
 
 <br/><br/>
 
@@ -275,17 +276,16 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <br/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=2400&pause=700&color=C77DFF&center=true&vCenter=true&width=750&lines=GOOD+IDEAS+DESERVE+TO+BE+SHARED.;COLLABORATION+CREATES+MAGIC.;LET'S+BUILD+SOMETHING+MEANINGFUL." />
+
 <br/>
 
 <a href="mailto:kartheeswarin25@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-
 <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
 <img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 
 <a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/GITHUB-4B0082?style=for-the-badge&logo=github&logoColor=white" />
@@ -306,7 +306,9 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <div align="center">
 
 ## 08. ✨ A NOTE TO MY FUTURE SELF
+
 <br/>
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=16&duration=2600&pause=800&color=E0AAFF&center=true&vCenter=true&width=750&lines=Remember+why+you+started.;Stay+curious.+Stay+humble.;Never+stop+learning.;Never+stop+creating.;Your+best+work+is+still+ahead." />
 
 <br/><br/>
@@ -324,4 +326,3 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,30:BA55D3,65:8A2BE2,100:10002B&height=180&section=footer&animation=fadeIn" />
 
 </div>
-
