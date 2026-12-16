@@ -3,7 +3,7 @@
 
 <!-- 🌌 ANIMATED GALAXY HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&text=KARTHEESWARI&fontColor=FFFFFF&fontSize=55&fontAlignY=45&animation=twinkling&stroke=BB86FC&strokeWidth=2" alt="Galaxy Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&text=KARTHEESWARI HERE&fontColor=FFFFFF&fontSize=55&fontAlignY=45&animation=twinkling&stroke=BB86FC&strokeWidth=2" alt="Galaxy Header"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=19&duration=2200&pause=700&color=CF9FFF&center=true&vCenter=true&width=750&lines=AI+%26+DATA+SCIENCE+STUDENT;FUTURE+AI+ENGINEER;CODE+%7C+CREATE+%7C+INNOVATE;CURIOUS+MIND.+CREATIVE+SOUL.+TECH+DRIVEN.;DREAM.+BUILD.+REPEAT." alt="Introduction"/>
 
