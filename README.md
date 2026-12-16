@@ -306,9 +306,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <div align="center">
 
 ## 08. ✨ A NOTE TO MY FUTURE SELF
-
 <br/>
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=16&duration=2600&pause=800&color=E0AAFF&center=true&vCenter=true&width=750&lines=Remember+why+you+started.;Stay+curious.+Stay+humble.;Never+stop+learning.;Never+stop+creating.;Your+best+work+is+still+ahead." />
 
 <br/><br/>
