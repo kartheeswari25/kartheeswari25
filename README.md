@@ -1,9 +1,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=250&amp;color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&amp;text=KARTHEESWARI&amp;fontColor=FFFFFF&amp;fontSize=55&amp;fontAlignY=45&amp;animation=fadeIn&amp;stroke=BB86FC&amp;strokeWidth=2" alt="Kartheeswari Galaxy Header"/>
+<!-- GALAXY HEADER -->
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;weight=600&amp;size=19&amp;duration=2500&amp;pause=900&amp;color=CF9FFF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=AI+%26+DATA+SCIENCE+STUDENT;FUTURE+AI+ENGINEER;CODE+%7C+CREATE+%7C+INNOVATE;CURIOUS+MIND.+CREATIVE+SOUL.+TECH+DRIVEN." alt="Typing introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=250&amp;color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&amp;text=KARTHEESWARI&amp;fontColor=FFFFFF&amp;fontSize=55&amp;fontAlignY=45&amp;animation=fadeIn&amp;stroke=BB86FC&amp;strokeWidth=2" alt="Galaxy Header"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;weight=600&amp;size=19&amp;duration=2500&amp;pause=900&amp;color=CF9FFF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=AI+%26+DATA+SCIENCE+STUDENT;FUTURE+AI+ENGINEER;CODE+%7C+CREATE+%7C+INNOVATE;CURIOUS+MIND.+CREATIVE+SOUL.+TECH+DRIVEN." alt="Introduction"/>
 
 <br/><br/>
 
@@ -17,11 +19,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=17&amp;duration=2500&amp;pause=800&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Not+just+learning+technology...;I'm+exploring+what's+possible.;Turning+curiosity+into+code.;Building+ideas+into+reality." alt="About Me Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=17&amp;duration=2500&amp;pause=800&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Not+just+learning+technology...;I'm+exploring+what's+possible.;Turning+curiosity+into+code.;Building+ideas+into+reality." alt="About Me"/>
 
 </div>
 
-<img align="right" width="260" src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" alt="Technology animation"/>
+<img align="right" width="260" src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" alt="Technology GIF"/>
 
 ### ✦ A LITTLE ABOUT ME
 
@@ -31,11 +33,11 @@ An AI &amp; Data Science student fascinated by the intersection of intelligence,
 
 I believe technology is more than writing code — it's about asking questions, exploring possibilities, and creating solutions that can make a difference.
 
-- 🧠 Exploring the world of Artificial Intelligence.
+- 🧠 Exploring Artificial Intelligence.
 - 🤖 Learning how machines learn and think.
 - 📊 Turning raw data into meaningful insights.
-- 💻 Strengthening my programming and problem-solving skills.
-- ✨ Experimenting, building, failing, and learning.
+- 💻 Strengthening my programming skills.
+- ✨ Experimenting, building, and learning.
 
 <br clear="right"/>
 
@@ -96,27 +98,21 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=2500&amp;pause=900&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Ideas+are+the+beginning+of+innovation.;Every+project+is+a+new+experiment." alt="Creative Lab Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=2500&amp;pause=900&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Ideas+are+the+beginning+of+innovation.;Every+project+is+a+new+experiment." alt="Creative Lab"/>
 
 <br/><br/>
 
 <a href="https://github.com/kartheeswari25?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-8A2BE2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-8A2BE2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/PYTHON%20PROJECTS-IN%20PROGRESS-8A2BE2?style=for-the-badge" alt="Python Projects"/>
-</a>
 
-<a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/MACHINE%20LEARNING-EXPLORING-BA55D3?style=for-the-badge" alt="Machine Learning"/>
-</a>
 
-<a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/DATA%20SCIENCE-COMING%20SOON-FF69B4?style=for-the-badge" alt="Data Science"/>
-</a>
 
 </div>
 
@@ -136,11 +132,13 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartheeswari25&amp;theme=midnight_purple" alt="GitHub Profile Summary"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartheeswari25&amp;theme=midnight_purple" alt="Profile Summary"/>
 
 </div>
 
 ---
+
+<!-- CONTRIBUTION GALAXY -->
 
 <h2 align="center">🪐 MY CONTRIBUTION GALAXY</h2>
 
@@ -148,7 +146,11 @@ I believe technology is more than writing code — it's about asking questions, 
 
 ### ✦ EVERY COMMIT TELLS A STORY ✦
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kartheeswari25&amp;bg_color=10002B&amp;color=DA70D6&amp;line=BB86FC&amp;point=FF69B4&amp;area=true&amp;hide_border=false" alt="GitHub Contribution Activity"/>
+<img width="100%" src="https://ghchart.rshah.org/8A2BE2/kartheeswari25" alt="GitHub Contribution Chart"/>
+
+<br/><br/>
+
+**EVERY SMALL CONTRIBUTION BUILDS A BIGGER FUTURE.**
 
 </div>
 
@@ -178,7 +180,7 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <h2>✧ A NOTE TO MY FUTURE SELF ✧</h2>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Every+expert+was+once+a+beginner.;Every+innovation+began+with+curiosity.;The+journey+is+just+getting+started." alt="Future Self Animation"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Every+expert+was+once+a+beginner.;Every+innovation+began+with+curiosity.;The+journey+is+just+getting+started." alt="Future Self"/>
 
 <br/><br/>
 
