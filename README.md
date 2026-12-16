@@ -222,7 +222,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### 🔥 CONTRIBUTION STREAK
 
-<img width="85%" src="https://streak-stats.demolab.com?user=kartheeswari25&theme=midnight-purple&background=10002B&ring=E0AAFF&fire=FF69B4&currStreakLabel=C77DFF&hide_border=true" />
+<img width="85%" src="https://streak-stats.demolab.com?user=kartheeswari25&background=FFFFFF&ring=9D4EDD&fire=7B2CBF&currStreakLabel=9D4EDD&sideLabels=7B2CBF&sideNums=5A189A&dates=9D4EDD&hide_border=true" />
 
 <br/><br/>
 
@@ -255,9 +255,8 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <img
   width="100%"
   src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-purple.gif"
-  alt="Purple Galaxy Contribution Snake"
+  alt="Purple Contribution Snake"
 />
-
 <br/><br/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=2400&pause=700&color=C77DFF&center=true&vCenter=true&width=750&lines=CONSISTENCY+OVER+PERFECTION.;PROGRESS+OVER+COMPARISON.;ONE+STEP+CLOSER+EVERY+DAY." />
