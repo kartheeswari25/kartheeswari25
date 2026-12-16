@@ -48,14 +48,14 @@ I believe technology is more than writing code — it's about asking questions, 
 
 | ✦ ELEMENT | ✧ MY IDENTITY |
 |:---|:---|
-| 🎓 **Who I Am** | AI & Data Science Explorer |
-| 🧠 **My Mindset** | Curious Thinker & Creative Learner |
-| 🔭 **My Interests** | AI, ML & Generative AI |
-| 💻 **My Toolkit** | Python, Java, C & Web Technologies |
-| 🚀 **My Ambition** | Building Intelligent Solutions |
-| 🌱 **Currently Growing** | Programming & Problem Solving |
-| ⚡ **My Superpower** | Turning Curiosity into Creativity |
-| 🌌 **My Vision** | Become an AI Engineer & Innovator |
+| **Who I Am** | AI & Data Science Explorer |
+| **My Mindset** | Curious Thinker & Creative Learner |
+| **My Interests** | AI, ML & Generative AI |
+| **My Toolkit** | Python, Java, C & Web Technologies |
+| **My Ambition** | Building Intelligent Solutions |
+| **Currently Growing** | Programming & Problem Solving |
+| **My Superpower** | Turning Curiosity into Creativity |
+| **My Vision** | Become an AI Engineer & Innovator |
 
 </div>
 
