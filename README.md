@@ -109,12 +109,12 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 
 | 🌌 DOMAIN | 🔮 WHAT INTERESTS ME |
 |:---:|:---:|
-| 🧠 Artificial Intelligence | Intelligent Systems |
-| 🧬 Machine Learning | Predictive Models |
-| 📊 Data Science | Data Analytics |
-| ✨ Generative AI | Creative AI Solutions |
-| 💻 Programming | Logic & Problem Solving |
-| 🌐 Web Development | Digital Experiences |
+| Artificial Intelligence | Intelligent Systems |
+| Machine Learning | Predictive Models |
+| Data Science | Data Analytics |
+| Generative AI | Creative AI Solutions |
+| Programming | Logic & Problem Solving |
+| Web Development | Digital Experiences |
 
 <br/>
 
