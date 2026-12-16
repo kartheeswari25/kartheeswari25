@@ -1,5 +1,5 @@
-<div align="center">
 
+<div align="center">
 
 <!-- ═══════════════════ 01. GALAXY HERO ═══════════════════ -->
 
@@ -250,15 +250,13 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### ✧ MY CODING ACTIVITY ✧
 
-<!-- ANIMATED GITHUB CONTRIBUTION SNAKE -->
-
+<!-- PURPLE GALAXY CONTRIBUTION SNAKE -->
 
 <img
   width="100%"
   src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-purple.gif"
   alt="Purple Galaxy Contribution Snake"
 />
-
 
 <br/><br/>
 
