@@ -276,25 +276,22 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=2400&pause=700&color=C77DFF&center=true&vCenter=true&width=750&lines=GOOD+IDEAS+DESERVE+TO+BE+SHARED.;COLLABORATION+CREATES+MAGIC.;LET'S+BUILD+SOMETHING+MEANINGFUL." />
 
-<br/><br/>
 
 <a href="mailto:kartheeswarin25@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
 
 <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
 <img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<br/><br/>
 
 <a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/GITHUB-4B0082?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br/><br/>
+<br/>
 
 ### 💜 OPEN TO LEARNING • CONNECTING • COLLABORATING
 
