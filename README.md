@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <!-- ═══════════════════ 01. GALAXY HERO ═══════════════════ -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:080014,20:240046,45:5A189A,70:9D4EDD,100:FF00FF&text=KARTHEESWARI&fontColor=FFFFFF&fontSize=65&fontAlignY=43&animation=fadeIn&stroke=E0AAFF&strokeWidth=2" />
