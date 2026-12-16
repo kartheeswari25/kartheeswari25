@@ -23,7 +23,6 @@
 </div>
 
 ---
-
 <!-- ═══════════ 02. ABOUT ME ═══════════ -->
 
 <div align="center">
@@ -64,7 +63,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 </div>
 
 ---
-
 <!-- ═══════════ 03. TECHNOLOGY ARSENAL ═══════════ -->
 
 <div align="center">
@@ -103,7 +101,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 </div>
 
 ---
-
 <!-- ═══════════ 04. TECH UNIVERSE ═══════════ -->
 
 <div align="center">
@@ -128,7 +125,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 </div>
 
 ---
-
 <!-- ═══════════ 05. CREATIVE PROJECT LAB ═══════════ -->
 
 <div align="center">
@@ -168,7 +164,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 </div>
 
 ---
-
 <!-- ═══════════ 06. GITHUB ANALYTICS ═══════════ -->
 
 <div align="center">
@@ -193,12 +188,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 
 <br/><br/>
 
-### 🏆 GITHUB TROPHIES
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=kartheeswari25&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" />
-
-<br/><br/>
-
 ### 🌌 PROFILE SUMMARY
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartheeswari25&theme=midnight_purple" />
@@ -210,7 +199,6 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 </div>
 
 ---
-
 <!-- ═══════════ 07. CONTRIBUTION GALAXY ═══════════ -->
 
 <div align="center">
