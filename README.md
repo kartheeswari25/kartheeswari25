@@ -221,13 +221,9 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### 🔥 CONTRIBUTION STREAK
 
+<img width="85%" src="https://streak-stats.demolab.com?user=kartheeswari25&theme=midnight-purple&background=10002B&ring=E0AAFF&fire=FF69B4&currStreakLabel=C77DFF&hide_border=true" />
 
-<img
-  width="100%"
-  src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-purple.gif"
-  alt="Purple Galaxy Contribution Snake"
-/>
-
+<br/><br/>
 
 ### 🌌 PROFILE SUMMARY
 
