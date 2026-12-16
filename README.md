@@ -1,15 +1,13 @@
-```html
+
 <div align="center">
 
-<!-- GALAXY HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;height=250&amp;color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&amp;text=KARTHEESWARI&amp;fontColor=FFFFFF&amp;fontSize=55&amp;fontAlignY=45&amp;animation=fadeIn&amp;stroke=BB86FC&amp;strokeWidth=2" alt="Kartheeswari Galaxy Header"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:12002F,35:4B0082,70:8A2BE2,100:FF00FF&height=220&section=header&text=KARTHEESWARI&fontSize=55&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;weight=600&amp;size=19&amp;duration=2500&amp;pause=900&amp;color=CF9FFF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=AI+%26+DATA+SCIENCE+STUDENT;FUTURE+AI+ENGINEER;CODE+%7C+CREATE+%7C+INNOVATE;CURIOUS+MIND.+CREATIVE+SOUL.+TECH+DRIVEN." alt="Typing introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2500&pause=900&color=CF9FFF&center=true&vCenter=true&width=750&lines=AI+%26+DATA+SCIENCE+STUDENT;FUTURE+AI+ENGINEER;CODE+%7C+CREATE+%7C+INNOVATE;CURIOUS+MIND.+CREATIVE+SOUL.+TECH+DRIVEN."/>
+<br/><br/>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=kartheeswari25&style=for-the-badge&color=8A2BE2&label=PROFILE+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=kartheeswari25&amp;style=for-the-badge&amp;color=8A2BE2&amp;label=PROFILE+VISITORS" alt="Profile Visitors"/>
 
 </div>
 
@@ -19,7 +17,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=17&duration=2500&pause=800&color=DA70D6&center=true&vCenter=true&width=650&lines=Not+just+learning+technology...;I'm+exploring+what's+possible.;Turning+curiosity+into+code.;Building+ideas+into+reality."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=17&amp;duration=2500&amp;pause=800&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Not+just+learning+technology...;I'm+exploring+what's+possible.;Turning+curiosity+into+code.;Building+ideas+into+reality." alt="About Me Animation"/>
 
 </div>
 
@@ -29,7 +27,7 @@
 
 Hey! I'm **Kartheeswari** 👋
 
-An AI & Data Science student fascinated by the intersection of intelligence, creativity, and technology.
+An AI &amp; Data Science student fascinated by the intersection of intelligence, creativity, and technology.
 
 I believe technology is more than writing code — it's about asking questions, exploring possibilities, and creating solutions that can make a difference.
 
@@ -45,10 +43,10 @@ I believe technology is more than writing code — it's about asking questions, 
 
 | ELEMENT | MY WORLD |
 |:---|:---|
-| 🎓 Identity | AI & Data Science Student |
-| 🧠 Mindset | Curious & Creative |
-| 🔭 Exploring | AI, ML & Generative AI |
-| 💻 Currently Learning | Python & Programming |
+| 🎓 Identity | AI &amp; Data Science Student |
+| 🧠 Mindset | Curious &amp; Creative |
+| 🔭 Exploring | AI, ML &amp; Generative AI |
+| 💻 Currently Learning | Python &amp; Programming |
 | 🎯 Mission | Become an AI Engineer |
 | ⚡ Philosophy | Learn. Experiment. Innovate. |
 
@@ -66,13 +64,13 @@ I believe technology is more than writing code — it's about asking questions, 
 
 ### ⟡ Programming Languages ⟡
 
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql&amp;theme=dark" alt="Programming Languages"/>
 
 <br/><br/>
 
-### ⟡ Tools & Development ⟡
+### ⟡ Tools &amp; Development ⟡
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=dark" alt="Development Tools"/>
 
 </div>
 
@@ -86,7 +84,7 @@ I believe technology is more than writing code — it's about asking questions, 
 |:---:|:---|
 | 🤖 AI | Intelligent Systems |
 | 🧠 ML | Predictive Models |
-| 📊 DATA | Analytics & Insights |
+| 📊 DATA | Analytics &amp; Insights |
 | ✨ GEN AI | Creative AI Solutions |
 | 💻 CODE | Building New Things |
 
@@ -98,21 +96,27 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&duration=2500&pause=900&color=DA70D6&center=true&vCenter=true&width=600&lines=Ideas+are+the+beginning+of+innovation.;Every+project+is+a+new+experiment."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=2500&amp;pause=900&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Ideas+are+the+beginning+of+innovation.;Every+project+is+a+new+experiment." alt="Creative Lab Animation"/>
 
 <br/><br/>
 
 <a href="https://github.com/kartheeswari25?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-8A2BE2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PYTHON_PROJECTS-IN_PROGRESS-8A2BE2?style=for-the-badge" alt="Python projects"/>
+<a href="https://github.com/kartheeswari25">
+<img src="https://img.shields.io/badge/PYTHON%20PROJECTS-IN%20PROGRESS-8A2BE2?style=for-the-badge" alt="Python Projects"/>
+</a>
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-EXPLORING-BA55D3?style=for-the-badge" alt="Machine learning"/>
+<a href="https://github.com/kartheeswari25">
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-EXPLORING-BA55D3?style=for-the-badge" alt="Machine Learning"/>
+</a>
 
-<img src="https://img.shields.io/badge/DATA_SCIENCE-COMING_SOON-FF69B4?style=for-the-badge" alt="Data science"/>
+<a href="https://github.com/kartheeswari25">
+<img src="https://img.shields.io/badge/DATA%20SCIENCE-COMING%20SOON-FF69B4?style=for-the-badge" alt="Data Science"/>
+</a>
 
 </div>
 
@@ -122,13 +126,17 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&show_icons=true&theme=tokyonight&bg_color=10002B&title_color=DA70D6&icon_color=BB86FC&text_color=FFFFFF&border_color=8A2BE2" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&amp;show_icons=true&amp;theme=tokyonight&amp;bg_color=10002B&amp;title_color=DA70D6&amp;icon_color=BB86FC&amp;text_color=FFFFFF&amp;border_color=8A2BE2" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&layout=compact&theme=tokyonight&bg_color=10002B&title_color=DA70D6&text_color=FFFFFF&border_color=8A2BE2" alt="Top languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=10002B&amp;title_color=DA70D6&amp;text_color=FFFFFF&amp;border_color=8A2BE2" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=kartheeswari25&theme=tokyonight&background=10002B&ring=DA70D6&fire=FF69B4&currStreakLabel=BB86FC&border=8A2BE2" alt="GitHub contribution streak"/>
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=kartheeswari25&amp;theme=tokyonight&amp;background=10002B&amp;ring=DA70D6&amp;fire=FF69B4&amp;currStreakLabel=BB86FC&amp;border=8A2BE2" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartheeswari25&amp;theme=midnight_purple" alt="GitHub Profile Summary"/>
 
 </div>
 
@@ -140,7 +148,7 @@ I believe technology is more than writing code — it's about asking questions, 
 
 ### ✦ EVERY COMMIT TELLS A STORY ✦
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartheeswari25&theme=tokyonight" alt="GitHub profile contribution summary"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kartheeswari25&amp;bg_color=10002B&amp;color=DA70D6&amp;line=BB86FC&amp;point=FF69B4&amp;area=true&amp;hide_border=false" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -151,15 +159,15 @@ I believe technology is more than writing code — it's about asking questions, 
 <div align="center">
 
 <a href="mailto:kartheeswarin25@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+<img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/>
 </a>
 
 <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
-<img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/kartheeswari25">
-<img src="https://img.shields.io/badge/GITHUB-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-4B0082?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
@@ -170,7 +178,7 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <h2>✧ A NOTE TO MY FUTURE SELF ✧</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&width=650&lines=Every+expert+was+once+a+beginner.;Every+innovation+began+with+curiosity.;The+journey+is+just+getting+started."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;size=16&amp;duration=3000&amp;pause=1000&amp;color=DA70D6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Every+expert+was+once+a+beginner.;Every+innovation+began+with+curiosity.;The+journey+is+just+getting+started." alt="Future Self Animation"/>
 
 <br/><br/>
 
@@ -178,8 +186,7 @@ I believe technology is more than writing code — it's about asking questions, 
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:8A2BE2,100:12002F&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF00FF,50:8A2BE2,100:12002F&amp;height=130&amp;section=footer" alt="Galaxy Footer"/>
 
 </div>
-```
 
