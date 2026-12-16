@@ -1,15 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,50:9B59B6,100:E6E6FA&height=200&section=header&text=Kartheeswari&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6A0DAD,50:9B59B6,100:E6E6FA&amp;height=200&amp;section=header&amp;text=Kartheeswari&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%26%20Data%20Science%20Student&amp;descAlignY=58&amp;descSize=18" width="100%" />
 
 <h2>👋 Hey there! Welcome to my GitHub</h2>
 
-<h3>
-  💜 Aspiring AI Engineer | Python Learner | Tech Explorer
-</h3>
+<h3>💜 Aspiring AI Engineer | Python Learner | Tech Explorer</h3>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B57EDC&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+AI+%F0%9F%A4%96;Learning+Machine+Learning+%F0%9F%A7%A0;Turning+Ideas+into+Code+%E2%9C%A8;Building+My+Future+One+Commit+at+a+Time+%F0%9F%92%9C" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=B57EDC&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Exploring+the+World+of+AI;Learning+Machine+Learning;Turning+Ideas+into+Code;Building+My+Future+One+Commit+at+a+Time" />
 
 </div>
 
@@ -17,7 +15,7 @@
 
 ## 🌷 About Me
 
-<img align="right" alt="Coding Girl" width="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" alt="Coding Animation" width="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 - 🎓 AI & Data Science Student.
 - 💻 Passionate about Artificial Intelligence.
@@ -25,9 +23,9 @@
 - 🐍 Currently learning Python and programming.
 - 📊 Interested in Data Science and Analytics.
 - 🚀 Working towards becoming an AI Engineer.
-- ✨ Learning, experimenting and growing every day.
+- ✨ Learning something new every day.
 
-<br clear="right"/>
+<br clear="right" />
 
 ---
 
@@ -36,13 +34,13 @@
 ### 👩‍💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql&amp;theme=dark" />
 </p>
 
 ### 🛠️ Tools I Use
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=dark" />
 </p>
 
 ---
@@ -50,18 +48,16 @@
 ## 🧠 Areas I'm Exploring
 
 <p align="center">
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-9370DB?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-BA55D3?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Science-9932CC?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-6A5ACD?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&amp;logo=openai&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-9370DB?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Deep_Learning-BA55D3?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Data_Science-9932CC?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-6A5ACD?style=for-the-badge&amp;logo=openai&amp;logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 My Projects
-
-<div align="center">
 
 | 💡 Project | 📝 Description | 🚧 Status |
 |:---|:---|:---:|
@@ -70,19 +66,19 @@
 | 📊 Data Science | Data analysis and visualization | 📌 Upcoming |
 | 🧠 AI Experiments | Exploring AI applications | 📌 Upcoming |
 
-</div>
-
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&show_icons=true&theme=tokyonight&title_color=BB86FC&icon_color=BB86FC&hide_border=true&count_private=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&amp;show_icons=true&amp;theme=tokyonight&amp;title_color=BB86FC&amp;icon_color=BB86FC&amp;hide_border=true" />
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=kartheeswari25&theme=tokyonight&ring=BB86FC&fire=FF69B4&currStreakLabel=BB86FC&hide_border=true" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=kartheeswari25&amp;theme=tokyonight&amp;ring=BB86FC&amp;fire=FF69B4&amp;currStreakLabel=BB86FC&amp;hide_border=true" />
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&layout=compact&theme=tokyonight&title_color=BB86FC&hide_border=true"/>
+<br />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&amp;layout=compact&amp;theme=tokyonight&amp;title_color=BB86FC&amp;hide_border=true" />
 
 </div>
 
@@ -93,15 +89,15 @@
 <div align="center">
 
 <a href="https://github.com/kartheeswari25">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
 </a>
 
 <a href="mailto:kartheeswarin25@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
 </a>
 
 </div>
@@ -118,7 +114,6 @@
 
 💜 Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,50:9B59B6,100:E6E6FA&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6A0DAD,50:9B59B6,100:E6E6FA&amp;height=120&amp;section=footer" width="100%" />
 
 </div>
-
