@@ -213,4 +213,3 @@ I believe technology is more than writing code — it's about asking questions, 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:8A2BE2,100:12002F&height=130&section=footer"/>
 
 </div>
-
