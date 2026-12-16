@@ -275,7 +275,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <br/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=2400&pause=700&color=C77DFF&center=true&vCenter=true&width=750&lines=GOOD+IDEAS+DESERVE+TO+BE+SHARED.;COLLABORATION+CREATES+MAGIC.;LET'S+BUILD+SOMETHING+MEANINGFUL." />
-
+<br/>
 
 <a href="mailto:kartheeswarin25@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" />
