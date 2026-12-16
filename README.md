@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<!-- ═══════════════ GALAXY PROFILE ═══════════════ -->
+<!-- ═══════════════════ 01. GALAXY HERO ═══════════════════ -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:080014,20:240046,45:5A189A,70:9D4EDD,100:FF00FF&text=KARTHEESWARI&fontColor=FFFFFF&fontSize=65&fontAlignY=43&animation=fadeIn&stroke=E0AAFF&strokeWidth=2" />
 
@@ -22,11 +22,13 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9D4EDD,50:5A189A,100:FF00FF&height=2&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9D4EDD,50:5A189A,100:FF00FF&height=2&section=header" />
 
 </div>
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+---
+
+<!-- ═══════════════════ 02. ABOUT ME ═══════════════════ -->
 
 <div align="center">
 
@@ -42,26 +44,30 @@
 
 **AI & Data Science Student | Aspiring AI Engineer**
 
+<p align="center">
 I am passionate about exploring the intersection of technology, creativity and intelligence.
+</p>
 
+<p align="center">
 I enjoy programming, discovering how intelligent systems work and transforming imaginative ideas into meaningful digital experiences.
+</p>
 
 <br/>
 
 ### ✦ MY DEVELOPER DNA ✦
 
-</div>
-
-| ✧ CATEGORY | ✧ DETAILS |
-|:---:|:---|
-| 🎓 Identity | AI & Data Science Student |
-| 💻 Interests | Artificial Intelligence, ML & Data Science |
-| 🧠 Languages | Python, Java & C |
-| 🔭 Exploring | Generative AI & Web Development |
-| 🎯 Ambition | Become an AI Engineer |
-| ⚡ Mindset | Learn • Experiment • Improve |
-
-<div align="center">
+<table align="center">
+<tr>
+<th align="center">✧ CATEGORY</th>
+<th align="center">✧ DETAILS</th>
+</tr>
+<tr><td align="center">🎓 Identity</td><td align="center">AI & Data Science Student</td></tr>
+<tr><td align="center">💻 Interests</td><td align="center">Artificial Intelligence, ML & Data Science</td></tr>
+<tr><td align="center">🧠 Languages</td><td align="center">Python, Java & C</td></tr>
+<tr><td align="center">🔭 Exploring</td><td align="center">Generative AI & Web Development</td></tr>
+<tr><td align="center">🎯 Ambition</td><td align="center">Become an AI Engineer</td></tr>
+<tr><td align="center">⚡ Mindset</td><td align="center">Learn • Experiment • Improve</td></tr>
+</table>
 
 <br/>
 
@@ -71,7 +77,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ TECH STACK ═══════════════ -->
+<!-- ═══════════════════ 03. TECH ARSENAL ═══════════════════ -->
 
 <div align="center">
 
@@ -102,8 +108,11 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 ### 🧬 TECHNOLOGIES I'M EXPLORING
 
 <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-7B2CBF?style=for-the-badge&logo=openai&logoColor=white" />
+
 <img src="https://img.shields.io/badge/MACHINE%20LEARNING-9D4EDD?style=for-the-badge&logo=tensorflow&logoColor=white" />
+
 <img src="https://img.shields.io/badge/DATA%20SCIENCE-C77DFF?style=for-the-badge&logo=databricks&logoColor=white" />
+
 <img src="https://img.shields.io/badge/GENERATIVE%20AI-E0AAFF?style=for-the-badge&logo=googlegemini&logoColor=black" />
 
 <br/><br/>
@@ -114,7 +123,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ TECH UNIVERSE ═══════════════ -->
+<!-- ═══════════════════ 04. TECH UNIVERSE ═══════════════════ -->
 
 <div align="center">
 
@@ -122,20 +131,22 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 *An infinite universe of ideas waiting to be discovered.*
 
-</div>
-
-| 🌌 DOMAIN | 🔮 WHAT INTERESTS ME |
-|:---:|:---|
-| Artificial Intelligence | Intelligent Systems |
-| Machine Learning | Predictive Models |
-| Data Science | Data Analytics |
-| Generative AI | Creative AI Solutions |
-| Programming | Logic & Problem Solving |
-| Web Development | Digital Experiences |
-
-<div align="center">
-
 <br/>
+
+<table align="center">
+<tr>
+<th align="center">🌌 DOMAIN</th>
+<th align="center">🔮 WHAT INTERESTS ME</th>
+</tr>
+<tr><td align="center">Artificial Intelligence</td><td align="center">Intelligent Systems</td></tr>
+<tr><td align="center">Machine Learning</td><td align="center">Predictive Models</td></tr>
+<tr><td align="center">Data Science</td><td align="center">Data Analytics</td></tr>
+<tr><td align="center">Generative AI</td><td align="center">Creative AI Solutions</td></tr>
+<tr><td align="center">Programming</td><td align="center">Logic & Problem Solving</td></tr>
+<tr><td align="center">Web Development</td><td align="center">Digital Experiences</td></tr>
+</table>
+
+<br/><br/>
 
 ### ✦ MY LEARNING PHILOSOPHY ✦
 
@@ -145,7 +156,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ CREATIVE LAB ═══════════════ -->
+<!-- ═══════════════════ 05. CREATIVE LAB ═══════════════════ -->
 
 <div align="center">
 
@@ -169,17 +180,17 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### ✦ CURRENTLY EXPLORING ✦
 
-</div>
-
-| 🚀 AREA | 💜 MY JOURNEY |
-|:---:|:---:|
-| Python Development | Learning |
-| Machine Learning | Exploring |
-| Data Science | Developing |
-| Generative AI | Discovering |
-| Creative Projects | Building |
-
-<div align="center">
+<table align="center">
+<tr>
+<th align="center">🚀 AREA</th>
+<th align="center">💜 MY JOURNEY</th>
+</tr>
+<tr><td align="center">Python Development</td><td align="center">Learning</td></tr>
+<tr><td align="center">Machine Learning</td><td align="center">Exploring</td></tr>
+<tr><td align="center">Data Science</td><td align="center">Developing</td></tr>
+<tr><td align="center">Generative AI</td><td align="center">Discovering</td></tr>
+<tr><td align="center">Creative Projects</td><td align="center">Building</td></tr>
+</table>
 
 <br/>
 
@@ -189,7 +200,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ GITHUB ANALYTICS ═══════════════ -->
+<!-- ═══════════════════ 06. GITHUB ANALYTICS ═══════════════════ -->
 
 <div align="center">
 
@@ -201,14 +212,17 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ### 💜 GITHUB STATISTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&show_icons=true&hide_border=true&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&layout=compact&hide_border=true&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF" />
+<img width="85%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&show_icons=true&hide_border=true&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&layout=compact&hide_border=true&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF" />
 
 <br/><br/>
 
 ### 🔥 CONTRIBUTION STREAK
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kartheeswari25&theme=midnight-purple&background=10002B&ring=E0AAFF&fire=FF69B4&currStreakLabel=C77DFF&hide_border=true" />
+<img width="85%" src="https://streak-stats.demolab.com?user=kartheeswari25&theme=midnight-purple&background=10002B&ring=E0AAFF&fire=FF69B4&currStreakLabel=C77DFF&hide_border=true" />
 
 <br/><br/>
 
@@ -224,7 +238,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ CONTRIBUTION GALAXY ═══════════════ -->
+<!-- ═══════════════════ 07. CONTRIBUTION GALAXY ═══════════════════ -->
 
 <div align="center">
 
@@ -242,7 +256,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=2400&pause=700&color=C77DFF&center=true&vCenter=true&width=750&lines=CONSISTENCY+OVER+PERFECTION.;PROGRESS+OVER+COMPARISON.;ONE+STEP+CLOSER+EVERY+DAY." />
 
-<br/>
+<br/><br/>
 
 **✧ BUILDING MY FUTURE ONE CONTRIBUTION AT A TIME ✧**
 
@@ -250,7 +264,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ CONNECT ═══════════════ -->
+<!-- ═══════════════════ 08. CONNECT ═══════════════════ -->
 
 <div align="center">
 
@@ -268,9 +282,13 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <img src="https://img.shields.io/badge/GMAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/kartheeswari-n-0a2b48349">
 <img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
+<br/><br/>
 
 <a href="https://github.com/kartheeswari25">
 <img src="https://img.shields.io/badge/GITHUB-4B0082?style=for-the-badge&logo=github&logoColor=white" />
@@ -286,7 +304,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 ---
 
-<!-- ═══════════════ FUTURE SELF ═══════════════ -->
+<!-- ═══════════════════ 09. FUTURE SELF ═══════════════════ -->
 
 <div align="center">
 
@@ -302,7 +320,7 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 *The universe is vast. My curiosity is even bigger.*
 
-<br/>
+<br/><br/>
 
 **「 THE JOURNEY NEVER ENDS 」**
 
