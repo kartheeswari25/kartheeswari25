@@ -251,7 +251,13 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 <!-- ANIMATED GITHUB CONTRIBUTION SNAKE -->
 
-<img width="100%" src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
+
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/kartheeswari25/kartheeswari25/output/github-contribution-grid-snake-purple.gif"
+  alt="Purple Galaxy Contribution Snake"
+/>
+
 
 <br/><br/>
 
