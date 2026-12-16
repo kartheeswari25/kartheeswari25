@@ -61,12 +61,12 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 <th align="center">✧ CATEGORY</th>
 <th align="center">✧ DETAILS</th>
 </tr>
-<tr><td align="center">🎓 Identity</td><td align="center">AI & Data Science Student</td></tr>
-<tr><td align="center">💻 Interests</td><td align="center">Artificial Intelligence, ML & Data Science</td></tr>
-<tr><td align="center">🧠 Languages</td><td align="center">Python, Java & C</td></tr>
-<tr><td align="center">🔭 Exploring</td><td align="center">Generative AI & Web Development</td></tr>
-<tr><td align="center">🎯 Ambition</td><td align="center">Become an AI Engineer</td></tr>
-<tr><td align="center">⚡ Mindset</td><td align="center">Learn • Experiment • Improve</td></tr>
+<tr><td align="center">Identity</td><td align="center">AI & Data Science Student</td></tr>
+<tr><td align="center">Interests</td><td align="center">Artificial Intelligence, ML & Data Science</td></tr>
+<tr><td align="center">Languages</td><td align="center">Python, Java & C</td></tr>
+<tr><td align="center">Exploring</td><td align="center">Generative AI & Web Development</td></tr>
+<tr><td align="center">Ambition</td><td align="center">Become an AI Engineer</td></tr>
+<tr><td align="center">Mindset</td><td align="center">Learn • Experiment • Improve</td></tr>
 </table>
 
 <br/>
