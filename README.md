@@ -33,12 +33,12 @@ An AI & Data Science student fascinated by the intersection of intelligence, cre
 
 I believe technology is more than writing code — it's about asking questions, exploring possibilities, and creating solutions that can make a difference.
 
-- 🧠 Exploring Artificial Intelligence.
-- 🤖 Discovering the world of Machine Learning.
-- 📊 Turning raw data into meaningful insights.
-- 💻 Building my programming and problem-solving skills.
-- 🚀 Exploring innovative ideas and technologies.
-- ✨ Learning today to create tomorrow.
+- Exploring Artificial Intelligence.
+- Discovering the world of Machine Learning.
+- Turning raw data into meaningful insights.
+- Building my programming and problem-solving skills.
+- Exploring innovative ideas and technologies.
+- Learning today to create tomorrow.
 
 <br clear="right"/>
 
@@ -97,11 +97,11 @@ I believe technology is more than writing code — it's about asking questions, 
 
 | DOMAIN | EXPLORING |
 |:---:|:---|
-| 🤖 AI | Intelligent Systems |
-| 🧠 ML | Predictive Models |
-| 📊 DATA | Analytics & Insights |
-| ✨ GEN AI | Creative AI Solutions |
-| 💻 CODE | Building New Things |
+| AI | Intelligent Systems |
+| ML | Predictive Models |
+| DATA | Analytics & Insights |
+| GEN AI | Creative AI Solutions |
+| CODE | Building New Things |
 
 <br/>
 
