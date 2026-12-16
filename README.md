@@ -272,3 +272,4 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,30:BA55D3,65:8A2BE2,100:10002B&height=180&section=footer&animation=fadeIn" />
 
 </div>
+
