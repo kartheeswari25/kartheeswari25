@@ -48,12 +48,12 @@ I enjoy learning programming, discovering how intelligent systems work and trans
 ### ✧ A LITTLE ABOUT ME ✧
 
 <table align="center">
-<tr><td align="center" width="180"><b>🌌 IDENTITY</b></td><td align="center">AI & Data Science Student</td></tr>
-<tr><td align="center"><b>🧠 INTERESTS</b></td><td align="center">AI • ML • Data Science</td></tr>
-<tr><td align="center"><b>💻 LANGUAGES</b></td><td align="center">Python • Java • C</td></tr>
-<tr><td align="center"><b>✨ EXPLORING</b></td><td align="center">Generative AI & Web Development</td></tr>
-<tr><td align="center"><b>🎯 GOAL</b></td><td align="center">Become an AI Engineer</td></tr>
-<tr><td align="center"><b>💎 MINDSET</b></td><td align="center">Learn • Experiment • Improve</td></tr>
+<tr><td align="center" width="180"><b> IDENTITY</b></td><td align="center">AI & Data Science Student</td></tr>
+<tr><td align="center"><b>INTERESTS</b></td><td align="center">AI • ML • Data Science</td></tr>
+<tr><td align="center"><b>LANGUAGES</b></td><td align="center">Python • Java • C</td></tr>
+<tr><td align="center"><b>EXPLORING</b></td><td align="center">Generative AI & Web Development</td></tr>
+<tr><td align="center"><b>GOAL</b></td><td align="center">Become an AI Engineer</td></tr>
+<tr><td align="center"><b>MINDSET</b></td><td align="center">Learn • Experiment • Improve</td></tr>
 </table>
 
 <br/>
