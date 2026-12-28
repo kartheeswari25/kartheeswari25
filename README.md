@@ -210,16 +210,6 @@ I enjoy programming, discovering how intelligent systems work and transforming i
 
 <br/>
 
-### 💜 GITHUB STATISTICS
-
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=kartheeswari25&show_icons=true&hide_border=true&bg_color=10002B&title_color=E0AAFF&icon_color=C77DFF&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartheeswari25&layout=compact&hide_border=true&bg_color=10002B&title_color=E0AAFF&text_color=FFFFFF" />
-
-<br/><br/>
-
 ### 🔥 CONTRIBUTION STREAK
 
 <img
